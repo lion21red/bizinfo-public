@@ -1,0 +1,54 @@
+# 사업나침반
+
+> 기업마당 정부지원사업 공고를 매일 모아 첨부 공고문의 자격·가점 조건까지 우리 회사와 대조하고, 신청서·사업계획서 초안까지 작성하는 지원사업 매칭 서비스입니다.
+
+- 공고 출처: 중소벤처기업부 「중소기업 지원사업 공고 조회 서비스」(공공데이터포털·기업마당 bizinfo.go.kr), 매일 수집
+- 판정은 공고 원문의 근거 문장과 함께 보여 주며, 서류로만 확인할 수 있는 조건은 '확인 필요'로 따로 표시한다
+- 매칭·신청서 초안은 로그인 후 앱에서 쓴다 (정식 출시 전 파일럿 기간: 테스터 30명 무료, 최종 설문까지 참여하면 출시일부터 1개월 일반 요금제 무료, 그 밖에는 출시 뒤 7일 무료 체험)
+
+## 주요 페이지
+
+- [사업나침반 홈](https://biznachim.kr/): 서비스 소개, 접수 중 공고 현황, 자주 묻는 질문
+- [데이터·매칭 방법](https://biznachim.kr/method.html): 공고를 모으고 판정하는 방법과 한계
+- [정부지원사업 매칭 서비스 고르는 법](https://biznachim.kr/matching-guide.html): 매칭 서비스를 고를 때 확인할 7가지와 사업나침반의 방식
+- [지원 서비스 안내](https://biznachim.kr/support_guide.html): 정부·지자체 지원을 12가지 유형으로 정리
+- [2026 지원사업 목록](https://biznachim.kr/plan2026.html): 2026년 정부 지원사업 안내 책자의 사업명과 원문 쪽
+- [게시판](https://biznachim.kr/board.html): 기업지원정보·지원사업 활용사례
+
+## 지원 유형별 안내
+
+- [사업화 지원, 무엇을 받을 수 있나요?](https://biznachim.kr/support-commercial.html)
+- [컨설팅 지원, 무엇을 받을 수 있나요?](https://biznachim.kr/support-consulting.html)
+- [경영비용 절감 지원, 무엇을 받을 수 있나요?](https://biznachim.kr/support-cost.html)
+- [디지털전환 지원, 무엇을 받을 수 있나요?](https://biznachim.kr/support-dx.html)
+- [수출·해외진출 지원, 무엇을 받을 수 있나요?](https://biznachim.kr/support-export.html)
+- [인력·고용 지원, 무엇을 받을 수 있나요?](https://biznachim.kr/support-hire.html)
+- [인증·지식재산 지원, 무엇을 받을 수 있나요?](https://biznachim.kr/support-ip.html)
+- [정책자금, 무엇을 받을 수 있나요?](https://biznachim.kr/support-loan.html)
+- [판로·마케팅 지원, 무엇을 받을 수 있나요?](https://biznachim.kr/support-market.html)
+- [기술개발(R&D) 지원, 무엇을 받을 수 있나요?](https://biznachim.kr/support-rnd.html)
+- [공간·장비 지원, 무엇을 받을 수 있나요?](https://biznachim.kr/support-space.html)
+- [창업 준비 지원, 무엇을 받을 수 있나요?](https://biznachim.kr/support-startup.html)
+
+## 최근 주요 소식
+
+- [2027년 미국 휴스턴 해양플랜트 판로확대 수출컨소시엄(OTC 2027) 한국관 참가기업 모집 공고](https://biznachim.kr/news-2026-12-25-3fca12aa.html) (2026-12-25)
+- [2027년 대ㆍ중소기업 안전보건 상생협력사업 수정 공고](https://biznachim.kr/news-2026-12-25-3f361609.html) (2026-12-25)
+- [2027년 스마트공장 구축지원사업 모집 수정 공고](https://biznachim.kr/news-2026-12-25-525b8e45.html) (2026-12-25)
+- [2027년 1차 한국도로공사 중소기업 기술개발 지원사업 공고](https://biznachim.kr/news-2026-12-24-e4e287e4.html) (2026-12-24)
+- [2027년 스케일업 기술사업화 프로그램 사업 2단계(R&D지원) 선정 공고](https://biznachim.kr/news-2026-12-22-87c28a8d.html) (2026-12-22)
+- [2027년 대ㆍ중소기업 안전보건 상생협력사업(건설업) 공고](https://biznachim.kr/news-2026-12-22-873b145d.html) (2026-12-22)
+- [2027년 환경기술개발사업 신규과제 추진계획 공고](https://biznachim.kr/news-2026-12-22-688900c2.html) (2026-12-22)
+- [2027년 대ㆍ중소기업 안전보건 상생협력사업 공고](https://biznachim.kr/news-2026-12-22-f04244ca.html) (2026-12-22)
+- [2026년 하반기 창업보육센터 신규 사업자 모집 공고](https://biznachim.kr/news-2026-12-21-07325152.html) (2026-12-21)
+- [2027년 일본 도쿄 K-F&B 판로 정착 및 수출 확대 수출컨소시엄 참여기업 모집 변경 공고(FOODEX JAPAN 2027 & 팝업스토어)](https://biznachim.kr/news-2026-12-18-43c5d19d.html) (2026-12-18)
+- [2027년 모두의 창업 프로젝트 멘토기관 모집 공고](https://biznachim.kr/news-2026-12-18-b31c4fff.html) (2026-12-18)
+- [2027년 한국식품산업클러스터진흥원 공동기술개발(기술사업화지원) 사업 공고](https://biznachim.kr/news-2026-12-17-57ae55c3.html) (2026-12-17)
+- [2027년 식품 기능성평가 지원 사업 공고](https://biznachim.kr/news-2026-12-16-91e1b8d4.html) (2026-12-16)
+- [2027년 중국 상하이 화동권 프리미엄 소비재 글로벌 판로개척 수출컨소시엄 참여기업 모집 공고](https://biznachim.kr/news-2026-12-16-5ea326c3.html) (2026-12-16)
+- [2027년 1차 국가신약개발사업 신규지원 대상과제 통합 공고](https://biznachim.kr/news-2026-12-16-59dbdb01.html) (2026-12-16)
+- [2027년 일본 치바 건설기계 및 건설기술 시장진출 수출컨소시엄 (CSPI 2027) 한국관 참가기업 모집 공고](https://biznachim.kr/news-2026-12-16-38776310.html) (2026-12-16)
+- [2027년 한국식품산업클러스터진흥원 기능성표시식품 개발 기술지원사업 모집 공고](https://biznachim.kr/news-2026-12-16-16cb29ae.html) (2026-12-16)
+- [2027년 국산의료기기 사용자(의료기관) 임상평가 지원 사업 모집 공고](https://biznachim.kr/news-2026-12-15-da884be3.html) (2026-12-15)
+- [2027년 로봇활용 제조혁신 지원사업 공고](https://biznachim.kr/news-2026-12-14-239db61f.html) (2026-12-14)
+- [2027년 제조기반기업 공정자동화 구축 지원사업 공고](https://biznachim.kr/news-2026-12-14-d86f8faa.html) (2026-12-14)
